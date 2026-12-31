@@ -61,6 +61,6 @@ For x86, unpacking `ow-snapshot.tar.xz` of Open Watcom in an empty directory is 
 
 - x86: FreeDOS 1.4 in QEMU, as a 486, Pentium, Nehalem and the standard CPU of QEMU, with and without a FAT32 disk. Not on
   a real PC, not on a CPU before the 486 and not on another DOS.
-- RISC-V: in QEMU. Not on a real board yet.
+- RISC-V: on the Milk-V Jupiter (SpacemiT K1: `SpacemiT X60`, 8 cores, 1600 MHz measured), and in QEMU as the other boards.
 
 License: GPL-2.0-or-later (`LICENSE`). The logo was drawn for this program.
