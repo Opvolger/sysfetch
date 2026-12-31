@@ -22,6 +22,8 @@ System information with a logo, like `neofetch` and `fastfetch`, for DOS. One so
 
 `SYSFETCH` shows it in colour, without `ANSI.SYS`. `SYSFETCH > FILE.TXT` writes plain text. There are no options.
 
+Pictures of it on real boards are under [On the boards](#on-the-boards).
+
 A line is only there if the program can find out the answer. Where it comes from:
 
 | Line | x86 | RISC-V |
@@ -61,6 +63,27 @@ For x86, unpacking `ow-snapshot.tar.xz` of Open Watcom in an empty directory is 
 
 - x86: FreeDOS 1.4 in QEMU, as a 486, Pentium, Nehalem and the standard CPU of QEMU, with and without a FAT32 disk. Not on
   a real PC, not on a CPU before the 486 and not on another DOS.
-- RISC-V: on the Milk-V Jupiter (SpacemiT K1: `SpacemiT X60`, 8 cores, 1600 MHz measured), and in QEMU as the other boards.
+- RISC-V: on these four boards (2026-12-31), and in QEMU.
+
+| Board | SoC | CPU | Cores | Clock, measured |
+| --- | --- | --- | --- | --- |
+| Milk-V Jupiter | SpacemiT K1 | SpacemiT X60 | 8 | 1600 MHz |
+| StarFive VisionFive 2 Lite | StarFive JH7110S | SiFive U74-MC | 4 | 1000 MHz |
+| Milk-V Duo S | SG2000 | T-Head | 1 | 850 MHz |
+| Milk-V Duo, 64 MB | CV1800B | T-Head | 1 | 850 MHz |
+
+DOS uses one core. On the two Duo boards the CPU does not tell its model, only its maker.
+
+### On the boards
+
+The Jupiter and the VisionFive: taken from the HDMI output. The Duo S and the Duo: photos of the monitor, on a USB DisplayLink adapter.
+
+![SYSFETCH on the Milk-V Jupiter](images/milkv-jupiter.png)
+
+![SYSFETCH on the StarFive VisionFive 2 Lite](images/visionfive-2-lite.png)
+
+![SYSFETCH on the Milk-V Duo S, photo of the monitor](images/milkv-duo-s.jpg)
+
+![SYSFETCH on the Milk-V Duo, photo of the monitor](images/milkv-duo.jpg)
 
 License: GPL-2.0-or-later (`LICENSE`). The logo was drawn for this program.
